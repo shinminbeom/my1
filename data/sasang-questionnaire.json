@@ -1,0 +1,561 @@
+{
+  "title": "사상체질 자가진단 설문지",
+  "description": "사상체질(태양인, 태음인, 소양인, 소음인)을 판별하기 위한 설문 문항입니다.",
+  "version": "1.0",
+  "responseScale": {
+    "type": "likert",
+    "options": [
+      { "value": 1, "label": "전혀 아니다" },
+      { "value": 2, "label": "아니다" },
+      { "value": 3, "label": "보통이다" },
+      { "value": 4, "label": "그렇다" },
+      { "value": 5, "label": "매우 그렇다" }
+    ]
+  },
+  "constitutionTypes": [
+    {
+      "code": "TY",
+      "name": "태양인",
+      "description": "폐는 크고 간은 작은 체질"
+    },
+    {
+      "code": "TM",
+      "name": "태음인",
+      "description": "간은 크고 폐는 작은 체질"
+    },
+    {
+      "code": "SY",
+      "name": "소양인",
+      "description": "비장은 크고 신장은 작은 체질"
+    },
+    {
+      "code": "SM",
+      "name": "소음인",
+      "description": "신장은 크고 비장은 작은 체질"
+    }
+  ],
+  "categories": [
+    {
+      "id": "body",
+      "name": "체형 및 외모",
+      "description": "신체적 특징에 관한 문항"
+    },
+    {
+      "id": "personality",
+      "name": "성격 및 기질",
+      "description": "성격적 특성에 관한 문항"
+    },
+    {
+      "id": "digestion",
+      "name": "소화 기능",
+      "description": "소화 및 식욕에 관한 문항"
+    },
+    {
+      "id": "physiology",
+      "name": "생리 기능",
+      "description": "수면, 배변, 땀 등에 관한 문항"
+    },
+    {
+      "id": "health",
+      "name": "건강 상태",
+      "description": "일반적인 건강 증상에 관한 문항"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "category": "body",
+      "text": "상체(어깨, 가슴)가 하체(엉덩이, 다리)보다 발달했다",
+      "weights": {
+        "TY": 5,
+        "TM": 1,
+        "SY": 2,
+        "SM": 1
+      }
+    },
+    {
+      "id": 2,
+      "category": "body",
+      "text": "허리 부위가 발달하고 튼튼한 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 5,
+        "SY": 2,
+        "SM": 1
+      }
+    },
+    {
+      "id": 3,
+      "category": "body",
+      "text": "전체적으로 체격이 마르고 약한 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 4,
+      "category": "body",
+      "text": "얼굴이 넓고 크며 어깨가 넓은 편이다",
+      "weights": {
+        "TY": 5,
+        "TM": 2,
+        "SY": 2,
+        "SM": 1
+      }
+    },
+    {
+      "id": 5,
+      "category": "body",
+      "text": "눈이 크고 입술이 두꺼운 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 5,
+        "SY": 2,
+        "SM": 1
+      }
+    },
+    {
+      "id": 6,
+      "category": "body",
+      "text": "걸을 때 앞으로 수그린 자세로 걷는 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 7,
+      "category": "body",
+      "text": "목소리가 크고 말할 때 활기찬 편이다",
+      "weights": {
+        "TY": 4,
+        "TM": 2,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 8,
+      "category": "body",
+      "text": "피부가 촉촉하고 땀이 잘 나는 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 5,
+        "SY": 3,
+        "SM": 1
+      }
+    },
+    {
+      "id": 9,
+      "category": "personality",
+      "text": "적극적이고 리더십이 강한 편이다",
+      "weights": {
+        "TY": 5,
+        "TM": 2,
+        "SY": 4,
+        "SM": 1
+      }
+    },
+    {
+      "id": 10,
+      "category": "personality",
+      "text": "자신감이 넘치고 과감한 편이다",
+      "weights": {
+        "TY": 5,
+        "TM": 3,
+        "SY": 4,
+        "SM": 1
+      }
+    },
+    {
+      "id": 11,
+      "category": "personality",
+      "text": "유순하고 침착하며 세심한 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 2,
+        "SY": 1,
+        "SM": 5
+      }
+    },
+    {
+      "id": 12,
+      "category": "personality",
+      "text": "내성적이고 잘 나서지 않으려는 경향이 있다",
+      "weights": {
+        "TY": 1,
+        "TM": 1,
+        "SY": 1,
+        "SM": 5
+      }
+    },
+    {
+      "id": 13,
+      "category": "personality",
+      "text": "끈기가 있고 목표를 향해 꾸준히 노력한다",
+      "weights": {
+        "TY": 2,
+        "TM": 5,
+        "SY": 2,
+        "SM": 3
+      }
+    },
+    {
+      "id": 14,
+      "category": "personality",
+      "text": "활동적이고 민첩하며 빠른 판단을 한다",
+      "weights": {
+        "TY": 4,
+        "TM": 2,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 15,
+      "category": "personality",
+      "text": "급한 성격으로 참을성이 부족한 편이다",
+      "weights": {
+        "TY": 4,
+        "TM": 1,
+        "SY": 5,
+        "SM": 2
+      }
+    },
+    {
+      "id": 16,
+      "category": "personality",
+      "text": "여러 가지 일을 동시에 진행하는 것을 좋아한다",
+      "weights": {
+        "TY": 3,
+        "TM": 2,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 17,
+      "category": "personality",
+      "text": "꼼꼼하고 계획적으로 일을 처리한다",
+      "weights": {
+        "TY": 1,
+        "TM": 3,
+        "SY": 1,
+        "SM": 5
+      }
+    },
+    {
+      "id": 18,
+      "category": "personality",
+      "text": "사교적이고 외향적이며 새로운 사람 만나기를 좋아한다",
+      "weights": {
+        "TY": 4,
+        "TM": 2,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 19,
+      "category": "digestion",
+      "text": "식욕이 왕성하고 식사량이 많은 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 5,
+        "SY": 3,
+        "SM": 1
+      }
+    },
+    {
+      "id": 20,
+      "category": "digestion",
+      "text": "소화가 잘 안 되고 자주 체한다",
+      "weights": {
+        "TY": 3,
+        "TM": 1,
+        "SY": 4,
+        "SM": 5
+      }
+    },
+    {
+      "id": 21,
+      "category": "digestion",
+      "text": "물이나 음료수를 많이 마시는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 5,
+        "SY": 4,
+        "SM": 1
+      }
+    },
+    {
+      "id": 22,
+      "category": "digestion",
+      "text": "찬 음식을 먹으면 배가 아프거나 설사를 한다",
+      "weights": {
+        "TY": 2,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 23,
+      "category": "digestion",
+      "text": "기름진 음식을 먹으면 속이 불편하다",
+      "weights": {
+        "TY": 3,
+        "TM": 1,
+        "SY": 5,
+        "SM": 4
+      }
+    },
+    {
+      "id": 24,
+      "category": "digestion",
+      "text": "식사를 거르면 힘들고 무기력해진다",
+      "weights": {
+        "TY": 1,
+        "TM": 4,
+        "SY": 2,
+        "SM": 3
+      }
+    },
+    {
+      "id": 25,
+      "category": "digestion",
+      "text": "소화가 잘 되어야 컨디션이 좋다",
+      "weights": {
+        "TY": 2,
+        "TM": 3,
+        "SY": 3,
+        "SM": 5
+      }
+    },
+    {
+      "id": 26,
+      "category": "digestion",
+      "text": "매운 음식을 즐겨 먹는다",
+      "weights": {
+        "TY": 2,
+        "TM": 3,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 27,
+      "category": "physiology",
+      "text": "땀을 많이 흘리는 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 5,
+        "SY": 3,
+        "SM": 1
+      }
+    },
+    {
+      "id": 28,
+      "category": "physiology",
+      "text": "땀을 흘리면 몸이 나른하고 기운이 빠진다",
+      "weights": {
+        "TY": 2,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 29,
+      "category": "physiology",
+      "text": "변비가 잘 생기는 편이다",
+      "weights": {
+        "TY": 4,
+        "TM": 3,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 30,
+      "category": "physiology",
+      "text": "설사를 자주 하는 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 31,
+      "category": "physiology",
+      "text": "잠이 많고 잘 자는 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 5,
+        "SY": 2,
+        "SM": 2
+      }
+    },
+    {
+      "id": 32,
+      "category": "physiology",
+      "text": "불면증이 있거나 잠이 적은 편이다",
+      "weights": {
+        "TY": 3,
+        "TM": 1,
+        "SY": 4,
+        "SM": 5
+      }
+    },
+    {
+      "id": 33,
+      "category": "physiology",
+      "text": "소변을 자주 보는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 1,
+        "SY": 2,
+        "SM": 4
+      }
+    },
+    {
+      "id": 34,
+      "category": "physiology",
+      "text": "더위를 많이 타는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 3,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 35,
+      "category": "physiology",
+      "text": "추위를 많이 타는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 1,
+        "SY": 1,
+        "SM": 5
+      }
+    },
+    {
+      "id": 36,
+      "category": "health",
+      "text": "감기에 잘 걸리는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 1,
+        "SY": 3,
+        "SM": 5
+      }
+    },
+    {
+      "id": 37,
+      "category": "health",
+      "text": "두통이 자주 발생한다",
+      "weights": {
+        "TY": 4,
+        "TM": 2,
+        "SY": 5,
+        "SM": 3
+      }
+    },
+    {
+      "id": 38,
+      "category": "health",
+      "text": "피로를 쉽게 느끼는 편이다",
+      "weights": {
+        "TY": 2,
+        "TM": 2,
+        "SY": 3,
+        "SM": 5
+      }
+    },
+    {
+      "id": 39,
+      "category": "health",
+      "text": "손발이 차가운 편이다",
+      "weights": {
+        "TY": 1,
+        "TM": 1,
+        "SY": 2,
+        "SM": 5
+      }
+    },
+    {
+      "id": 40,
+      "category": "health",
+      "text": "얼굴이나 몸에 열이 자주 오른다",
+      "weights": {
+        "TY": 3,
+        "TM": 2,
+        "SY": 5,
+        "SM": 1
+      }
+    },
+    {
+      "id": 41,
+      "category": "health",
+      "text": "알레르기나 피부 질환이 있다",
+      "weights": {
+        "TY": 3,
+        "TM": 2,
+        "SY": 4,
+        "SM": 4
+      }
+    },
+    {
+      "id": 42,
+      "category": "health",
+      "text": "어깨나 목이 자주 뭉치고 결린다",
+      "weights": {
+        "TY": 4,
+        "TM": 3,
+        "SY": 4,
+        "SM": 2
+      }
+    },
+    {
+      "id": 43,
+      "category": "health",
+      "text": "관절이 약하거나 통증이 있다",
+      "weights": {
+        "TY": 3,
+        "TM": 2,
+        "SY": 2,
+        "SM": 4
+      }
+    },
+    {
+      "id": 44,
+      "category": "health",
+      "text": "스트레스를 받으면 몸이 아프다",
+      "weights": {
+        "TY": 3,
+        "TM": 2,
+        "SY": 4,
+        "SM": 5
+      }
+    },
+    {
+      "id": 45,
+      "category": "health",
+      "text": "평소 건강하고 병이 잘 안 생긴다",
+      "weights": {
+        "TY": 2,
+        "TM": 5,
+        "SY": 3,
+        "SM": 1
+      }
+    }
+  ]
+}
